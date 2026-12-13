@@ -4,6 +4,10 @@
 
 [最新公告](https://github.com/hyh-1107/YaowuHuilang/releases/latest)　·　[完整更新日志](CHANGELOG.md)　·　[反馈与建议](https://github.com/hyh-1107/YaowuHuilang/issues)
 
+[![封阳君挥刀迎战不相狐禅，身后是满月和红桥](screenshots/fox.png)](screenshots/fox.png)
+
+<p align="center"><b>砂城 · 浮运狐窗</b>　封阳君与雪豹迎战不相狐禅</p>
+
 平将门把布都御魂插进地面时，你终于等到了出手的机会。可这一刀该砍向谁？
 
 白发阶段的平将门不会受伤。要趁剑还在地里时打碎剑上的日轮封印。等第三重封印破裂，他才会以赤发之姿拔剑近身。到了这一刻，刚才让你抢着贴近的那把剑，又成了你最需要躲开的东西。
@@ -12,6 +16,18 @@
 
 > **当前开发版 v0.554**　7 位可操作角色 · 13 个主线地区 · 25 场主线战与 3 场番外战  
 > 本版把地点移到分组标题上，按人名就能找到对手。[查看全部 28 场战斗](https://github.com/hyh-1107/YaowuHuilang/releases/tag/v0.554)
+
+## 战斗瞬间
+
+以下画面截自 v0.554，保留游戏中的技能栏、血条与招式提示。点击图片可查看 1280 × 720 原图。
+
+| 离岛 · 焚霞舞台 | 高天原 · 天岩户 |
+| :---: | :---: |
+| [![不知火挥出赤蓝双扇，面灵气用光束还击](screenshots/shiranui.png)](screenshots/shiranui.png) | [![空相面灵气在神殿前展开花阵，天照悬于空中](screenshots/amaterasu.png)](screenshots/amaterasu.png) |
+| **不知火** · 双扇贴地扫来，面灵气仍在维持光束。 | **天照** · 空相面灵气以白面起手，花阵在殿前展开。 |
+| **枷岛 · 笼梦花狱** | **砂城 · 金沙演武台** |
+| [![笼梦祸津神展开双翼，花刺从面灵气身后破土而出](screenshots/dream.png)](screenshots/dream.png) | [![毗沙门天掷出金槌，空相面灵气以交叉丝线迎击](screenshots/drum.png)](screenshots/drum.png) |
+| **笼梦祸津神** · 满墙眼睛盯着你，真正的危险却在脚下。 | **毗沙门天** · 金槌划出一道弧线，落地后还会弹起。 |
 
 ## 先挑一场想打的
 
