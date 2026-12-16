@@ -28,6 +28,8 @@
 
 我自己想招式、试玩和调手感。代码、美术和特效用了 ChatGPT 和 Codex 辅助。
 
-现在只有 Windows 版。这个仓库用来放实机截图和更新记录，暂时没有开放下载。等素材的使用权限确认好以后，打算免费放出来。有什么建议可以在 [Issues](https://github.com/hyh-1107/YaowuHuilang/issues) 里留言。
+[免费下载 Windows 64 位版](https://github.com/hyh-1107/YaowuHuilang/releases/download/v0.57.0/YAOWUHUILANG-v0.57.0-Win64.zip) · [查看 v0.57.0 更新公告](https://github.com/hyh-1107/YaowuHuilang/releases/tag/v0.57.0)
+
+下载后请把 ZIP 全部解压，再双击 `YAOWUHUILANG.EXE` 即可游玩。有什么建议可以在 [Issues](https://github.com/hyh-1107/YaowuHuilang/issues) 里留言。
 
 个人非商业同人作品，与《阴阳师》官方无关。相关角色和素材的权利归原权利人所有。
